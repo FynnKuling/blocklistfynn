@@ -1,0 +1,8 @@
+pixel.facebook.com
+an.facebook.com
+static.ads-twitter.com
+ads-api.twitter.com
+ads.linkedin.com
+analytics.pointdrive.linkedin.com
+ads.pinterest.com
+ads-sg.tiktok.com
